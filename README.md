@@ -4,7 +4,6 @@ AgentForge is a specialized React application designed to assist participants of
 
 By leveraging the **Gemini 2.5 Flash** model, AgentForge transforms rough ideas into professional submission packages, complete with technical architecture, formatted READMEs, and video scripts.
 
-![AgentForge Preview](https://via.placeholder.com/1200x600/0f172a/3b82f6?text=AgentForge+Capstone+Builder)
 
 ## ✨ Features
 
